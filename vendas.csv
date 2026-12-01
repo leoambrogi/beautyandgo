@@ -1,0 +1,37 @@
+data;produto;quantidade;preco_unitario;categoria
+02/08/2026;Shampoo;4;110;Cabelos 
+03/08/2026;Condicionador;3;130;Cabelos 
+04/08/2026;Perfume;1;800;Perfumaria 
+05/08/2026;Sabonete;8;35;Higiene pessoal
+06/08/2026;Batom;3;135;Maquiagem 
+07/08/2026;Óleo de cabelo;2;200;Cabelos 
+08/08/2026;Espuma de barbear;5;30;Barbear
+09/08/2026;Blush;2;225;Maquiagem 
+10/08/2026;Shampoo;5;110;Cabelos 
+11/08/2026;Perfume;2;800;Perfumaria 
+12/08/2026;Sabonete;10;35;Higiene pessoal
+13/08/2026;Condicionador;4;130;Cabelos 
+14/08/2026;Batom;4;135;Maquiagem 
+15/08/2026;Óleo de cabelo;3;200;Cabelos 
+16/08/2026;Espuma de barbear;6;30;Barbear
+17/08/2026;Blush;3;225;Maquiagem 
+18/08/2026;Perfume;1;800;Perfumaria 
+19/08/2026;Shampoo;4;110;Cabelos 
+20/08/2026;Sabonete;9;35;Higiene pessoal
+21/08/2026;Condicionador;5;130;Cabelos 
+22/08/2026;Batom;5;135;Maquiagem 
+23/08/2026;Óleo de cabelo;3;200;Cabelos 
+24/08/2026;Perfume;2;800;Perfumaria 
+25/08/2026;Espuma de barbear;7;30;Barbear
+26/08/2026;Blush;4;225;Maquiagem 
+27/08/2026;Shampoo;6;110;Cabelos 
+28/08/2026;Sabonete;12;35;Higiene pessoal
+29/08/2026;Condicionador;4;130;Cabelos 
+30/08/2026;Batom;4;135;Maquiagem 
+31/08/2026;Óleo de cabelo;4;200;Cabelos 
+01/09/2026;Perfume;2;800;Perfumaria 
+02/09/2026;Espuma de barbear;6;30;Barbear
+03/09/2026;Blush;3;225;Maquiagem 
+04/09/2026;Shampoo;5;110;Cabelos 
+05/09/2026;Perfume;1;800;Perfumaria 
+

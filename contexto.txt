@@ -1,0 +1,15 @@
+BEAUTY AND GO
+
+Periodo analisado: 02 de agosto de 2026 a 05 de setembro de 2026.
+
+A Beauty and Go e uma empresa do segmento de cosmeticos, que atua na comercializacao de produtos de beleza, higiene pessoal e autocuidado. A empresa atende consumidores de todos os generos, buscando oferecer produtos de qualidade e um bom atendimento.
+
+Seu modelo de negocio envolve vendas pela internet e presencialmente. A empresa utiliza um galpao residencial como deposito, onde realiza o armazenamento e a organizacao dos produtos comercializados.
+
+Entre os produtos vendidos estao shampoos, condicionadores, blushes, batons, oleos de cabelo, espumas de barbear, sabonetes e perfumes.
+
+Este projeto apresenta uma simulacao da movimentacao comercial da Beauty and Go durante o periodo analisado. Os registros de vendas foram organizados em um arquivo CSV, contendo as datas, os produtos, as quantidades vendidas, os precos unitarios e as categorias correspondentes.
+
+As informacoes administrativas da empresa, incluindo sua meta de faturamento e seu orcamento previsto para despesas, estao armazenadas em um arquivo JSON.
+
+Os dados utilizados neste trabalho sao ficticios e foram elaborados para fins academicos, com o objetivo de permitir a aplicacao de conhecimentos de Python na organizacao e analise de informacoes empresariais.

@@ -1,0 +1,18 @@
+{
+    "empresa": "Beauty and Go",
+    "segmento": "Mercado de cosmeticos",
+    "modelo_negocio": "Comercio eletronico e presencial",
+    "publico_alvo": "Consumidores de todos os generos",
+    "estrutura_fisica": "Galpao residencial utilizado como deposito",
+    "periodo_inicio": "2026-08-02",
+    "periodo_fim": "2026-09-05",
+    "meta_faturamento": 15000.00,
+    "orcamento_despesas": 8000.00,
+    "categorias": [
+        "Cabelos",
+        "Maquiagem",
+        "Barbear",
+        "Higiene pessoal",
+        "Perfumaria"
+    ]
+}
