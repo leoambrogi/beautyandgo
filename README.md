@@ -26,19 +26,28 @@ O projeto está organizado em cinco arquivos principais:
 - **analise.py:** contém o programa desenvolvido em Python, responsável por ler os arquivos e realizar os cálculos necessários para a análise.
 - **README.md:** apresenta as informações gerais do projeto e as instruções para sua utilização.
 
+
 ## 4. Funcionamento do programa
 
-O programa utiliza os módulos `csv` e `json` do Python para acessar as informações armazenadas nos arquivos.
+O programa foi desenvolvido em Python e utiliza os módulos `csv` e `json` para realizar a leitura e organização dos dados da empresa.
 
-A partir dos dados de vendas e das configurações da empresa, serão realizadas as seguintes operações:
+Inicialmente, são carregadas as informações do contexto empresarial, do arquivo de configuração e dos registros de vendas. Em seguida, o programa realiza cálculos e organiza os resultados para apresentar uma análise do desempenho comercial da Beauty and Go.
+
+As principais operações realizadas são:
 
 1. Leitura dos arquivos CSV e JSON.
-2. Cálculo do valor total de cada registro de venda.
+2. Cálculo do valor total de cada venda, considerando a quantidade e o preço unitário.
 3. Cálculo do faturamento total do período.
 4. Identificação da quantidade total de unidades vendidas e do número de registros.
 5. Identificação do produto com maior quantidade vendida.
-6. Comparação do faturamento obtido com a meta estabelecida pela empresa.
-7. Apresentação dos resultados por meio de mensagens claras.
+6. Cálculo do faturamento individual de cada produto.
+7. Comparação do faturamento entre as categorias de produtos.
+8. Identificação do produto que gera o maior faturamento.
+9. Cálculo da média de faturamento por registro de venda.
+10. Comparação do faturamento obtido com a meta estabelecida pela empresa.
+11. Comparação entre o faturamento total e o orçamento previsto para despesas.
+
+Ao final, os resultados são apresentados no terminal por meio de mensagens que permitem acompanhar o desempenho comercial da empresa.
 
 ## 5. Metas e informações administrativas
 
